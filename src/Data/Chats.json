@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "messages": [
+      { "from": "Alice", "text": "Hey, how are you?", "timestamp": "10:01 AM" },
+      { "from": "Me", "text": "Good, thanks! You?", "timestamp": "10:02 AM" },
+      { "from": "Alice", "text": "I'm fine too 😄", "timestamp": "10:03 AM" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "messages": [
+      { "from": "Bob", "text": "Are we meeting today?", "timestamp": "9:30 AM" },
+      { "from": "Me", "text": "Yes, at 2 PM!", "timestamp": "9:31 AM" },
+      { "from": "Bob", "text": "Perfect, see you then 👋", "timestamp": "9:32 AM" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "messages": [
+      { "from": "Charlie", "text": "Check this out!", "timestamp": "11:15 AM" },
+      { "from": "Me", "text": "Nice, that’s awesome 🔥", "timestamp": "11:16 AM" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "David",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "messages": [
+      { "from": "David", "text": "Did you finish the report?", "timestamp": "8:45 AM" },
+      { "from": "Me", "text": "Almost done, sending it soon.", "timestamp": "8:46 AM" },
+      { "from": "David", "text": "Cool, thanks bro!", "timestamp": "8:47 AM" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Emma",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "messages": [
+      { "from": "Emma", "text": "Good morning ☀️", "timestamp": "7:00 AM" },
+      { "from": "Me", "text": "Morning! How’s work?", "timestamp": "7:02 AM" },
+      { "from": "Emma", "text": "Busy as always 😅", "timestamp": "7:05 AM" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Frank",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "messages": [
+      { "from": "Frank", "text": "Yo! Game night today?", "timestamp": "9:10 PM" },
+      { "from": "Me", "text": "Of course! Same time?", "timestamp": "9:12 PM" },
+      { "from": "Frank", "text": "Yup, let’s gooo 🎮", "timestamp": "9:13 PM" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Grace",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "messages": [
+      { "from": "Grace", "text": "Happy Birthday!! 🎉", "timestamp": "6:00 PM" },
+      { "from": "Me", "text": "Thank you so much 💖", "timestamp": "6:02 PM" },
+      { "from": "Grace", "text": "Hope you have a great one!", "timestamp": "6:03 PM" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Henry",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "messages": [
+      { "from": "Henry", "text": "Did you watch the new movie?", "timestamp": "10:20 PM" },
+      { "from": "Me", "text": "Not yet, any good?", "timestamp": "10:21 PM" },
+      { "from": "Henry", "text": "Yeah, totally worth it! 🎬", "timestamp": "10:23 PM" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Irene",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "messages": [
+      { "from": "Irene", "text": "Let's plan a trip soon 🌴", "timestamp": "4:30 PM" },
+      { "from": "Me", "text": "Yes please! Somewhere cool.", "timestamp": "4:32 PM" },
+      { "from": "Irene", "text": "How about Goa? 🏖️", "timestamp": "4:34 PM" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Jack",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "messages": [
+      { "from": "Jack", "text": "Bro, that project was tough!", "timestamp": "11:00 PM" },
+      { "from": "Me", "text": "Tell me about it 😂", "timestamp": "11:01 PM" },
+      { "from": "Jack", "text": "We nailed it though 💪", "timestamp": "11:02 PM" }
+    ]
+  }
+]
