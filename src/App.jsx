@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
-import Sidebar from './components/Sidebar'
-import ChatWindow from './components/ChatWindow'
+import Sidebar from './Components/Sidebar'
+import ChatWindow from './Components/ChatWindow'
 import chatsData from './data/chats.json'
 
 export default function App() {
