@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import Sidebar from './Components/Sidebar'
 import ChatWindow from './Components/ChatWindow'
-import chatsData from './data/chats.json'
+import chatsData from './Data/Chats.json'
 
 export default function App() {
   const [chats, setChats] = useState([])
